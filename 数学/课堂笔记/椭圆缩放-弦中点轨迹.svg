@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="270" viewBox="0 0 740 270">
+<rect width="740" height="270" fill="white"/>
+<style>text{font-family:Sarasa Gothic SC,sans-serif;fill:#202831} .label{font-family:serif;font-style:italic}</style>
+<path d="M 344.00 155.00 L 396.00 155.00" fill="none" stroke="#59616b" stroke-width="1.65"/>
+<path d="M 396.00 155.00 L 386.00 149.00" fill="none" stroke="#59616b" stroke-width="1.65"/>
+<path d="M 396.00 155.00 L 386.00 161.00" fill="none" stroke="#59616b" stroke-width="1.65"/>
+<text x="370.00" y="143.00" font-size="15" text-anchor="middle">缩放</text>
+<text x="176.00" y="22.00" font-size="20" text-anchor="middle">原图：中点在小椭圆上</text>
+<path d="M 24.00 153.00 L 332.00 153.00" fill="none" stroke="#9ba0a6" stroke-width="1.2"/>
+<path d="M 176.00 257.00 L 176.00 49.00" fill="none" stroke="#9ba0a6" stroke-width="1.2"/>
+<ellipse cx="176.00" cy="153.00" rx="132.00" ry="88.00" fill="none" stroke="#203344" stroke-width="2"/>
+<text x="335.00" y="158.00" font-size="17" text-anchor="start" class="label">x</text>
+<text x="181.00" y="49.00" font-size="17" text-anchor="start" class="label">y</text>
+<ellipse cx="209.00" cy="153.00" rx="33.00" ry="22.00" fill="none" stroke="#59616b" stroke-width="2.3" stroke-dasharray="6 3"/>
+<path d="M 121.69 72.79 L 296.31 189.21" fill="none" stroke="#203344" stroke-width="1.9"/>
+<path d="M 176.00 153.00 L 209.00 131.00" fill="none" stroke="#59616b" stroke-width="1.6"/>
+<circle cx="176.00" cy="153.00" r="3.3" fill="#111821"/>
+<text x="159.00" y="171.00" font-size="17" text-anchor="start" class="label">O</text>
+<circle cx="242.00" cy="153.00" r="3.3" fill="#111821"/>
+<text x="251.00" y="171.00" font-size="17" text-anchor="start" class="label">P</text>
+<circle cx="209.00" cy="131.00" r="3.3" fill="#111821"/>
+<text x="215.00" y="121.00" font-size="17" text-anchor="start" class="label">M</text>
+<text x="556.00" y="22.00" font-size="20" text-anchor="middle">圆图：以 OP′ 为直径</text>
+<path d="M 404.00 153.00 L 712.00 153.00" fill="none" stroke="#9ba0a6" stroke-width="1.2"/>
+<path d="M 556.00 257.00 L 556.00 49.00" fill="none" stroke="#9ba0a6" stroke-width="1.2"/>
+<ellipse cx="556.00" cy="153.00" rx="100.00" ry="100.00" fill="none" stroke="#203344" stroke-width="2"/>
+<text x="715.00" y="158.00" font-size="17" text-anchor="start" class="label">u</text>
+<text x="561.00" y="49.00" font-size="17" text-anchor="start" class="label">v</text>
+<ellipse cx="581.00" cy="153.00" rx="25.00" ry="25.00" fill="none" stroke="#59616b" stroke-width="2.3" stroke-dasharray="6 3"/>
+<path d="M 514.86 61.86 L 647.14 194.14" fill="none" stroke="#203344" stroke-width="1.9"/>
+<path d="M 556.00 153.00 L 581.00 128.00" fill="none" stroke="#59616b" stroke-width="1.6"/>
+<path d="M 576.00 133.00 L 581.00 138.00" fill="none" stroke="#59616b" stroke-width="1.15"/>
+<path d="M 581.00 138.00 L 586.00 133.00" fill="none" stroke="#59616b" stroke-width="1.15"/>
+<circle cx="556.00" cy="153.00" r="3.3" fill="#111821"/>
+<text x="539.00" y="171.00" font-size="17" text-anchor="start" class="label">O</text>
+<circle cx="606.00" cy="153.00" r="3.3" fill="#111821"/>
+<text x="615.00" y="171.00" font-size="17" text-anchor="start" class="label">P′</text>
+<circle cx="581.00" cy="128.00" r="3.3" fill="#111821"/>
+<text x="587.00" y="118.00" font-size="17" text-anchor="start" class="label">M′</text>
+</svg>
